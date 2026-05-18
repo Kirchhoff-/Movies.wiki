@@ -18,3 +18,21 @@ There are only two exceptions to this rule:
 Task - [#681](https://github.com/Kirchhoff-/Movies/issues/681)
 
 Pull request - [#734](https://github.com/Kirchhoff-/Movies/pull/734)
+
+### Keep `UIEntertainmentPerson` and `UIPersonCredit` as separate models
+At first glance, `UIEntertainmentPerson` and `UIPersonCredit` appear structurally similar, which raised the question of whether they should be merged into a single abstraction.
+
+The goal was to reduce duplication and simplify the model layer.
+
+The decision was made to keep these models separate.
+
+Positive:
+- clearer separation of concerns;
+- stronger module boundaries;
+- simpler shared abstractions;
+- easier future evolution of feature-specific models.
+
+Negative:
+- some structural duplication between models remains.
+
+Task - [Difference between `UIEntertainmentPerson` and `UIPersonCredit`](https://github.com/Kirchhoff-/Movies/issues/668)
